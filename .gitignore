@@ -9,3 +9,6 @@ Nabu_2.2.0.23_调试直连版_v5.apk
 Nabu_2.2.0.23_调试直连版_v6_全面屏适配.apk
 # 反编译工具，不入库
 apktool.jar
+# 给雷蛇的授权邮件（含个人邮箱，不入库）
+razer-permission-letter-en.md
+razer-permission-letter-zh.md
